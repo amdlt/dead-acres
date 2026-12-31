@@ -63,7 +63,7 @@
     ['village', 'And then, smoke. Someone was alive out there.'],
     ['fortress', 'Weeks in. The wall is holding.'],
     ['fire', 'For now.'],
-    ['arcade', 'Or skip all that. Seven nights, one light, your friends.']
+    ['arcade', 'Or skip all that. Twenty-eight nights, one light, your friends.']
   ];
   var img = $('stage-img'), cap = $('stage-cap'), thumbs = $('thumbs'), at = 0;
 
