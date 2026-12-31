@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://amdlt.github.io/dead-acres/"><img src="page/img/readme-banner.jpg" alt="Dead Acres. Build something worth coming back to. Free, Mac and Windows, solo or up to 6." width="100%"></a>
+  <a href="https://amdlt.github.io/dead-acres/"><img src="page/img/readme-banner.jpg" alt="Dead Acres. Somewhere in the fog, a light is still on. Free, Mac and Windows, solo or up to 6." width="100%"></a>
 </p>
 
 <p align="center">
@@ -9,9 +9,9 @@
 </p>
 
 <p align="center">
-  <b>Daylight is for building. Night is for finding out if it was enough.</b><br>
-  An open-world zombie survival game about the base you build and the horde that wants in.<br>
-  A full story campaign, twenty lands, hordes of over a thousand. Alone, or with up to six.
+  <b>Nobody knows how far the fog goes. You're about to find out.</b><br>
+  An open-world survival RPG in a land that is never the same twice.<br>
+  Become someone, meet the people still living out there, and build the one place the dead can't take. Alone, or with up to six.
 </p>
 
 <p align="center">
@@ -19,12 +19,12 @@
 </p>
 
 <p align="center">
-  <img src="page/img/readme-fortress.jpg" alt="A late base at night with a horde at the wall" width="49%">
   <img src="page/img/readme-road.jpg" alt="Day one on a foggy road" width="49%">
+  <img src="page/img/readme-orchards.jpg" alt="The old orchards in blossom" width="49%">
+  <img src="page/img/readme-flooded.jpg" alt="The flooded town" width="49%">
+  <img src="page/img/readme-city.jpg" alt="The city ruins" width="49%">
+  <img src="page/img/readme-fortress.jpg" alt="A late base at night with a horde at the wall" width="49%">
   <img src="page/img/readme-fire.jpg" alt="Fire and lasers at the wall" width="49%">
-  <img src="page/img/readme-len.jpg" alt="A man sitting in a ruined house" width="49%">
-  <img src="page/img/readme-houses.jpg" alt="Houses with their lights on at night" width="49%">
-  <img src="page/img/readme-mountains.jpg" alt="Snowy mountains and a fallen pylon" width="49%">
 </p>
 
 ## First launch
