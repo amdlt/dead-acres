@@ -10,9 +10,9 @@
   var os = phone ? 'phone' : /Win/i.test(plat) || /Windows/i.test(ua) ? 'win' : /Mac/i.test(plat) || /Macintosh/i.test(ua) ? 'mac' : /Linux|X11|CrOS/i.test(plat + ' ' + ua) ? 'linux' : 'other';
 
   var links = {
-    mac: { href: 'https://github.com/amdlt/dead-acres/raw/apps/Dead-Acres-Mac.zip', name: 'Mac' },
-    win: { href: 'https://github.com/amdlt/dead-acres/raw/apps/Dead-Acres-Windows.zip', name: 'Windows' },
-    linux: { href: 'https://github.com/amdlt/dead-acres/raw/apps/Dead-Acres-Linux.tar.gz', name: 'Linux' }
+    mac: { href: 'https://github.com/Rising-Tower-Studios/dead-acres-downloads/raw/apps/Dead-Acres-Mac.zip', name: 'Mac' },
+    win: { href: 'https://github.com/Rising-Tower-Studios/dead-acres-downloads/raw/apps/Dead-Acres-Windows.zip', name: 'Windows' },
+    linux: { href: 'https://github.com/Rising-Tower-Studios/dead-acres-downloads/raw/apps/Dead-Acres-Linux.tar.gz', name: 'Linux' }
   };
 
   if (os === 'win' || os === 'linux') {
