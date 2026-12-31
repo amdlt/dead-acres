@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <title>Dead Acres</title>
-<meta name="claude:search" content="Teaser and download page for Dead Acres, a foggy open-world zombie survival and base building game seen from above, for Mac and Windows. It shows pictures of the game, what is in it, and one button to download it with first-launch steps. Dark pine green page with pixel art, like a store page for a game.">
+<meta name="claude:search" content="Teaser and download page for Dead Acres, a foggy open-world zombie survival and base building game seen from above, for Mac, Windows and Linux. It shows pictures of the game, what is in it, and one button to download it with first-launch steps. Dark pine green page with pixel art, like a store page for a game.">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Build something worth coming back to. Somewhere in the fog, a light is still on. An open-world zombie survival RPG in a land that is never the same twice. Solo or up to six. Free for Mac and Windows.">
+<meta name="description" content="Somewhere in the fog, a light is still on. An open-world zombie survival RPG in a land that is never the same twice. Solo or up to six. Free for Mac, Windows and Linux.">
 <meta name="theme-color" content="#0a1012">
 <meta property="og:title" content="Dead Acres">
-<meta property="og:description" content="Somewhere in the fog, a light is still on. A survival RPG, solo or up to six. Free for Mac and Windows.">
+<meta property="og:description" content="Somewhere in the fog, a light is still on. A survival RPG, solo or up to six. Free for Mac, Windows and Linux.">
 <meta property="og:type" content="website">
-<meta property="og:image" content="https://amdlt.github.io/dead-acres/page/img/share.jpg">
+<meta property="og:image" content="https://rising-tower-studios.github.io/dead-acres/page/img/share.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="page/img/icon.png">
 <link rel="preload" href="page/font.woff2" as="font" type="font/woff2" crossorigin>
@@ -19,13 +19,14 @@
 <body>
 
 <header class="hero">
+  <a class="studio-link" href="https://rising-tower-studios.github.io/"><img src="page/img/studio.png" alt="" width="50" height="44"><span>Rising Tower Studios</span></a>
   <img class="hero-art" src="page/img/hero.webp" alt="A cabin and a watchtower in a foggy pine clearing. Two survivors hold a broken fence against a crowd of the dead.">
   <div class="fog fog-a" aria-hidden="true"></div>
   <div class="fog fog-b" aria-hidden="true"></div>
   <div class="hero-shade" aria-hidden="true"></div>
 
   <div class="hero-text">
-    <p class="kicker">Free · Mac and Windows · Solo or up to 6</p>
+    <p class="kicker">Free · Mac, Windows and Linux · Solo or up to 6</p>
     <h1>Dead Acres</h1>
     <p class="tagline">Somewhere in the fog, a light is still on.</p>
 
@@ -35,7 +36,7 @@
         <span id="main-dl-label">Download for Mac</span>
       </a>
       <p class="get-note">
-        <a id="other-dl" data-os="win" href="https://github.com/amdlt/dead-acres/raw/apps/Dead-Acres-Windows.zip">Download for Windows instead</a>
+        <span id="others">Also for <a data-os="win" href="https://github.com/amdlt/dead-acres/raw/apps/Dead-Acres-Windows.zip">Windows</a> and <a data-os="linux" href="https://github.com/amdlt/dead-acres/raw/apps/Dead-Acres-Linux.tar.gz">Linux</a></span>
         <span class="dot">·</span> under 100 MB <span class="dot">·</span> updates itself
       </p>
     </div>
@@ -182,7 +183,7 @@
       </ul>
     </div>
   </div>
-  <p class="fine center" style="margin-top:1.2rem">Playing with friends needs the Mac or Windows app. The game updates itself each time it opens.</p>
+  <p class="fine center" style="margin-top:1.2rem">Playing with friends needs the downloaded game. The game updates itself each time it opens.</p>
 </section>
 
 <section class="download" id="download">
@@ -214,14 +215,27 @@
         <li>If Windows shows a blue warning, click <b>More info</b>, then <b>Run anyway</b>.</li>
       </ol>
     </div>
+    <div class="dl-card" id="card-linux">
+      <a class="btn" data-os="linux" href="https://github.com/amdlt/dead-acres/raw/apps/Dead-Acres-Linux.tar.gz">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 20h16"/></svg>
+        <span>Download for Linux</span>
+      </a>
+      <p class="fine">64-bit Intel or AMD, a Linux from 2022 or later</p>
+      <ol>
+        <li>Extract the archive. Keep the files together in one folder.</li>
+        <li>Open <b>dead-acres</b> in that folder.</li>
+        <li>On a Steam Deck, add it in Desktop Mode as a non-Steam game.</li>
+      </ol>
+    </div>
   </div>
-  <p class="fine center">The warnings appear because the game isn't signed with Apple or Microsoft yet. If it doesn't open, tell whoever sent you this page.</p>
+  <p class="fine center">The Mac and Windows warnings appear because the game isn't signed with Apple or Microsoft yet. If it doesn't open, tell whoever sent you this page.</p>
 </section>
 
 </main>
 
 <footer>
   <p class="foot-title">Dead Acres</p>
+  <p class="studio">A game by <a href="https://rising-tower-studios.github.io/">Rising Tower Studios</a></p>
   <p>Made with Godot Engine. Licences of the free software inside come in the Licenses folder of each download. The page's typeface is Barlow, under the <a href="page/LICENSE-Barlow.txt">SIL Open Font License</a>.</p>
 </footer>
 

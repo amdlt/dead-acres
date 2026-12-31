@@ -7,20 +7,21 @@
   var plat = (navigator.userAgentData && navigator.userAgentData.platform) || navigator.platform || '';
   var touchMac = /Mac/.test(plat) && navigator.maxTouchPoints > 1;            // an iPad says it is a Mac
   var phone = /Android|iPhone|iPad|iPod/i.test(ua) || touchMac;
-  var os = phone ? 'phone' : /Win/i.test(plat) || /Windows/i.test(ua) ? 'win' : /Mac/i.test(plat) || /Macintosh/i.test(ua) ? 'mac' : 'other';
+  var os = phone ? 'phone' : /Win/i.test(plat) || /Windows/i.test(ua) ? 'win' : /Mac/i.test(plat) || /Macintosh/i.test(ua) ? 'mac' : /Linux|X11|CrOS/i.test(plat + ' ' + ua) ? 'linux' : 'other';
 
   var links = {
     mac: { href: 'https://github.com/amdlt/dead-acres/raw/apps/Dead-Acres-Mac.zip', name: 'Mac' },
-    win: { href: 'https://github.com/amdlt/dead-acres/raw/apps/Dead-Acres-Windows.zip', name: 'Windows' }
+    win: { href: 'https://github.com/amdlt/dead-acres/raw/apps/Dead-Acres-Windows.zip', name: 'Windows' },
+    linux: { href: 'https://github.com/amdlt/dead-acres/raw/apps/Dead-Acres-Linux.tar.gz', name: 'Linux' }
   };
 
-  if (os === 'win') {
-    var main = $('main-dl'), other = $('other-dl');
-    main.href = links.win.href; main.dataset.os = 'win'; $('main-dl-label').textContent = 'Download for Windows';
-    other.href = links.mac.href; other.dataset.os = 'mac'; other.textContent = 'Download for Mac instead';
-    $('card-win').parentNode.insertBefore($('card-win'), $('card-mac'));
+  if (os === 'win' || os === 'linux') {
+    var main = $('main-dl'), rest = ['mac', 'win', 'linux'].filter(function (k) { return k !== os; });
+    main.href = links[os].href; main.dataset.os = os; $('main-dl-label').textContent = 'Download for ' + links[os].name;
+    $('others').querySelectorAll('a').forEach(function (a, i) { var k = rest[i]; a.href = links[k].href; a.dataset.os = k; a.textContent = links[k].name; });
+    $('card-' + os).parentNode.insertBefore($('card-' + os), $('card-mac'));
   }
-  if (os === 'mac' || os === 'win') $('card-' + os).classList.add('mine');
+  if (links[os]) $('card-' + os).classList.add('mine');
   if (os === 'phone') { $('get').hidden = true; $('phone').hidden = false; }
 
   // ── After a click on a download: say what happens next ──
