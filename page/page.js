@@ -46,19 +46,24 @@
   });
 
   // ── Picture viewer ──
+  // In the order you live them: who you are, the road in, first shelter, the lands, the living, the long nights.
   var shots = [
-    ['fortress', 'The wall is holding. For now.'],
-    ['road', 'Day one. All you have is a car and a direction.'],
-    ['fire', 'When the wall goes, everything you built goes to work.'],
-    ['len', 'You are not the only one left.'],
-    ['build', 'Plan it from above. See what every gun can reach.'],
+    ['hero', 'First, decide who you were.'],
+    ['road', 'Day one. A car, a direction, and nothing on the radio.'],
+    ['len', 'The first door that opens.'],
     ['nest', 'They come from somewhere.'],
-    ['houses', 'Lights on. Someone is home.'],
-    ['fight', 'Some of them are bigger.'],
-    ['swamp', 'Twenty lands. None of them empty.'],
-    ['mail', 'Not everything out here is dead.'],
-    ['snow', 'Winter doesn\'t slow them down.'],
-    ['arcade', 'Arcade. Keep the light on until dawn.']
+    ['fight', 'And that some of them are bigger.'],
+    ['build', 'So you start to build.'],
+    ['skills', 'And you learn. Fast, if you want to keep it.'],
+    ['orchards', 'Further out, the land changes.'],
+    ['flooded', 'A town went under here. Most of it stayed.'],
+    ['desert', 'Somebody strung this wire. Somebody still mends it.'],
+    ['frozen', 'The ice holds. Mostly.'],
+    ['city', 'Nobody talks about the city.'],
+    ['village', 'And then, smoke. Someone was alive out there.'],
+    ['fortress', 'Weeks in. The wall is holding.'],
+    ['fire', 'For now.'],
+    ['arcade', 'Or skip all that. Seven nights, one light, your friends.']
   ];
   var img = $('stage-img'), cap = $('stage-cap'), thumbs = $('thumbs'), at = 0;
 
