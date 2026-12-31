@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://amdlt.github.io/dead-acres/"><img src="page/img/readme-banner.jpg" alt="Dead Acres. Build something worth coming back to. Early version, Mac and Windows, free." width="100%"></a>
+  <a href="https://amdlt.github.io/dead-acres/"><img src="page/img/readme-banner.jpg" alt="Dead Acres. Build something worth coming back to. Free, Mac and Windows, solo or up to 6." width="100%"></a>
 </p>
 
 <p align="center">
@@ -9,8 +9,9 @@
 </p>
 
 <p align="center">
-  The roads are empty and the nights are not.<br>
-  Scavenge by day, raise a base piece by piece, and hold it when the horde comes out of the fog.
+  <b>Daylight is for building. Night is for finding out if it was enough.</b><br>
+  An open-world zombie survival game about the base you build and the horde that wants in.<br>
+  A full story campaign, twenty lands, hordes of over a thousand. Alone, or with up to six.
 </p>
 
 <p align="center">

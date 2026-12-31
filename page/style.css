@@ -208,8 +208,9 @@ section { padding: 0 1.25rem; }
 }
 .state .cols > div { padding: 2rem 2.2rem 1.6rem; }
 .state .cols > div + div { border-left: 1px solid var(--line); }
-.state ul { list-style: none; margin: 0 0 1.2rem; padding: 0; }
-.state li { padding: .42rem 0 .42rem 1.7rem; position: relative; }
+.state ul { list-style: none; margin: 0; padding: 0; }
+.state li { padding: .5rem 0 .5rem 1.7rem; position: relative; color: #c9d2cc; }
+.state li b { color: var(--bone); font-weight: 600; }
 .state li::before { content: ""; position: absolute; left: .15rem; top: 1.02em; width: .55rem; height: .55rem; background: var(--lamp); transform: rotate(45deg); }
 .next-list li::before { background: none; box-shadow: inset 0 0 0 2px var(--mist); }
 .fine { font-size: .92rem; color: var(--mist); }

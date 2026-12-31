@@ -47,18 +47,18 @@
 
   // ── Picture viewer ──
   var shots = [
-    ['fortress', 'A late base at night. The wall is holding, for now.'],
-    ['road', 'Day one. Two hundred and twelve miles from where you started.'],
-    ['fire', 'Fire, lasers, and still they come.'],
-    ['len', 'Not everyone out here wants to hurt you.'],
-    ['build', 'Your base from above, with what each turret can reach.'],
-    ['nest', 'Farmland, and a nest in the middle of the road.'],
+    ['fortress', 'The wall is holding. For now.'],
+    ['road', 'Day one. All you have is a car and a direction.'],
+    ['fire', 'When the wall goes, everything you built goes to work.'],
+    ['len', 'You are not the only one left.'],
+    ['build', 'Plan it from above. See what every gun can reach.'],
+    ['nest', 'They come from somewhere.'],
     ['houses', 'Lights on. Someone is home.'],
     ['fight', 'Some of them are bigger.'],
-    ['swamp', 'The wetland.'],
-    ['mail', 'A small old woman sorting envelopes by touch, without looking.'],
+    ['swamp', 'Twenty lands. None of them empty.'],
+    ['mail', 'Not everything out here is dead.'],
     ['snow', 'Winter doesn\'t slow them down.'],
-    ['arcade', 'Arcade: seven nights on one hill.']
+    ['arcade', 'Arcade. Keep the light on until dawn.']
   ];
   var img = $('stage-img'), cap = $('stage-cap'), thumbs = $('thumbs'), at = 0;
 
