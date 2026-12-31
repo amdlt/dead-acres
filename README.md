@@ -1,11 +1,13 @@
 <p align="center">
-  <a href="https://amdlt.github.io/dead-acres/"><img src="page/img/readme-banner.jpg" alt="Dead Acres. Somewhere in the fog, a light is still on. Free, Mac and Windows, solo or up to 6." width="100%"></a>
+  <a href="https://amdlt.github.io/dead-acres/"><img src="page/img/readme-banner.jpg" alt="Dead Acres. Somewhere in the fog, a light is still on. Free, Mac, Windows and Linux, solo or up to 6." width="100%"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/amdlt/dead-acres/raw/apps/Dead-Acres-Mac.zip"><img src="page/img/readme-mac.png" alt="Download for Mac" width="380"></a>
+  <a href="https://github.com/amdlt/dead-acres/raw/apps/Dead-Acres-Mac.zip"><img src="page/img/readme-mac.png" alt="Download for Mac" width="270"></a>
   &nbsp;
-  <a href="https://github.com/amdlt/dead-acres/raw/apps/Dead-Acres-Windows.zip"><img src="page/img/readme-win.png" alt="Download for Windows" width="380"></a>
+  <a href="https://github.com/amdlt/dead-acres/raw/apps/Dead-Acres-Windows.zip"><img src="page/img/readme-win.png" alt="Download for Windows" width="270"></a>
+  &nbsp;
+  <a href="https://github.com/amdlt/dead-acres/raw/apps/Dead-Acres-Linux.tar.gz"><img src="page/img/readme-linux.png" alt="Download for Linux" width="270"></a>
 </p>
 
 <p align="center">
@@ -34,5 +36,7 @@ The game updates itself each time it opens, so you download it once.
 **Mac:** open the zip, drag Dead Acres into Applications and open it. The Mac refuses the first time. Go to System Settings > Privacy & Security, scroll down and click Open Anyway.
 
 **Windows:** extract everything into one folder, keep the files together and open Dead Acres. If Windows shows a warning, click More info, then Run anyway.
+
+**Linux:** extract the archive, keep the files together and open dead-acres. It needs a 64-bit Intel or AMD computer and a Linux from 2022 or later. On a Steam Deck, add it in Desktop Mode as a non-Steam game.
 
 <sub>Licences of the free software inside, such as Godot Engine and webrtc-native, come in the Licenses folder of each download.</sub>
