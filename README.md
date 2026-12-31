@@ -25,8 +25,8 @@
   <img src="page/img/readme-orchards.jpg" alt="The old orchards in blossom" width="49%">
   <img src="page/img/readme-flooded.jpg" alt="The flooded town" width="49%">
   <img src="page/img/readme-city.jpg" alt="The city ruins" width="49%">
-  <img src="page/img/readme-fortress.jpg" alt="A late base at night with a horde at the wall" width="49%">
-  <img src="page/img/readme-fire.jpg" alt="Fire and lasers at the wall" width="49%">
+  <img src="page/img/readme-fortress.jpg" alt="A late base behind its wall in the pine woods" width="49%">
+  <img src="page/img/readme-fire.jpg" alt="Fire along the wall and the dead pressing in" width="49%">
 </p>
 
 ## First launch
