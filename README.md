@@ -1,13 +1,13 @@
 <p align="center">
-  <a href="https://amdlt.github.io/dead-acres/"><img src="page/img/readme-banner.jpg" alt="Dead Acres. Somewhere in the fog, a light is still on. Free, Mac, Windows and Linux, solo or up to 6." width="100%"></a>
+  <a href="https://rising-tower-studios.github.io/dead-acres/"><img src="page/img/readme-banner.jpg" alt="Dead Acres. Somewhere in the fog, a light is still on. Free, Mac, Windows and Linux, solo or up to 6." width="100%"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/amdlt/dead-acres/raw/apps/Dead-Acres-Mac.zip"><img src="page/img/readme-mac.png" alt="Download for Mac" width="270"></a>
+  <a href="https://github.com/Rising-Tower-Studios/dead-acres-downloads/raw/apps/Dead-Acres-Mac.zip"><img src="page/img/readme-mac.png" alt="Download for Mac" width="270"></a>
   &nbsp;
-  <a href="https://github.com/amdlt/dead-acres/raw/apps/Dead-Acres-Windows.zip"><img src="page/img/readme-win.png" alt="Download for Windows" width="270"></a>
+  <a href="https://github.com/Rising-Tower-Studios/dead-acres-downloads/raw/apps/Dead-Acres-Windows.zip"><img src="page/img/readme-win.png" alt="Download for Windows" width="270"></a>
   &nbsp;
-  <a href="https://github.com/amdlt/dead-acres/raw/apps/Dead-Acres-Linux.tar.gz"><img src="page/img/readme-linux.png" alt="Download for Linux" width="270"></a>
+  <a href="https://github.com/Rising-Tower-Studios/dead-acres-downloads/raw/apps/Dead-Acres-Linux.tar.gz"><img src="page/img/readme-linux.png" alt="Download for Linux" width="270"></a>
 </p>
 
 <p align="center">
@@ -17,7 +17,7 @@
 </p>
 
 <p align="center">
-  <a href="https://amdlt.github.io/dead-acres/"><img src="page/img/readme-page.png" alt="See the game's page" width="300"></a>
+  <a href="https://rising-tower-studios.github.io/dead-acres/"><img src="page/img/readme-page.png" alt="See the game's page" width="300"></a>
 </p>
 
 <p align="center">

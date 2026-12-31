@@ -2,245 +2,25 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Dead Acres</title>
-<meta name="claude:search" content="Teaser and download page for Dead Acres, a foggy open-world zombie survival and base building game seen from above, for Mac, Windows and Linux. It shows pictures of the game, what is in it, and one button to download it with first-launch steps. Dark pine green page with pixel art, like a store page for a game.">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Somewhere in the fog, a light is still on. An open-world zombie survival RPG in a land that is never the same twice. Solo or up to six. Free for Mac, Windows and Linux.">
-<meta name="theme-color" content="#0a1012">
+<title>Dead Acres has moved</title>
+<meta http-equiv="refresh" content="0; url=https://rising-tower-studios.github.io/dead-acres/">
+<link rel="canonical" href="https://rising-tower-studios.github.io/dead-acres/">
+<meta name="description" content="Dead Acres has moved to the Rising Tower Studios site.">
 <meta property="og:title" content="Dead Acres">
 <meta property="og:description" content="Somewhere in the fog, a light is still on. A survival RPG, solo or up to six. Free for Mac, Windows and Linux.">
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://rising-tower-studios.github.io/dead-acres/page/img/share.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="page/img/icon.png">
-<link rel="preload" href="page/font.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="page/style.css">
+<style>
+  html { background: #0a1012; color: #ebe6d6; font: 18px/1.5 system-ui, sans-serif; }
+  body { margin: 0; min-height: 100vh; display: grid; place-items: center; text-align: center; padding: 1.5rem; }
+  a { color: #e6b85c; }
+</style>
+<script>location.replace('https://rising-tower-studios.github.io/dead-acres/' + location.hash);</script>
 </head>
 <body>
-
-<header class="hero">
-  <a class="studio-link" href="https://rising-tower-studios.github.io/"><img src="page/img/studio.png" alt="" width="50" height="44"><span>Rising Tower Studios</span></a>
-  <img class="hero-art" src="page/img/hero.webp" alt="A cabin and a watchtower in a foggy pine clearing. Two survivors hold a broken fence against a crowd of the dead.">
-  <div class="fog fog-a" aria-hidden="true"></div>
-  <div class="fog fog-b" aria-hidden="true"></div>
-  <div class="hero-shade" aria-hidden="true"></div>
-
-  <div class="hero-text">
-    <p class="kicker">Free · Mac, Windows and Linux · Solo or up to 6</p>
-    <h1>Dead Acres</h1>
-    <p class="tagline">Somewhere in the fog, a light is still on.</p>
-
-    <div class="get" id="get">
-      <a class="btn" id="main-dl" data-os="mac" href="https://github.com/amdlt/dead-acres/raw/apps/Dead-Acres-Mac.zip">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 20h16"/></svg>
-        <span id="main-dl-label">Download for Mac</span>
-      </a>
-      <p class="get-note">
-        <span id="others">Also for <a data-os="win" href="https://github.com/amdlt/dead-acres/raw/apps/Dead-Acres-Windows.zip">Windows</a> and <a data-os="linux" href="https://github.com/amdlt/dead-acres/raw/apps/Dead-Acres-Linux.tar.gz">Linux</a></span>
-        <span class="dot">·</span> under 100 MB <span class="dot">·</span> updates itself
-      </p>
-    </div>
-
-    <div class="get phone" id="phone" hidden>
-      <p class="phone-line">This one needs a bigger screen. Come back on a Mac or a PC.</p>
-      <button class="btn ghost" id="copy" type="button">Copy the link</button>
-    </div>
-  </div>
-
-  <a class="scroll-cue" href="#game" aria-label="See the game">
-    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
-  </a>
-</header>
-
-<main>
-
-<section class="intro" id="game">
-  <p class="lead">Nobody knows how far the fog goes. You're about to find out.</p>
-  <p class="sub">An open-world survival RPG. Become someone, cross a land that is never the same twice, meet the people still living in it, and build the one place the dead can't take. Alone, or with up to six.</p>
-</section>
-
-<section class="viewer" aria-label="Pictures of the game">
-  <figure class="stage">
-    <img id="stage-img" src="page/img/fortress.jpg" alt="">
-    <figcaption id="stage-cap"></figcaption>
-    <button class="nav prev" id="prev" type="button" aria-label="Previous picture"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></button>
-    <button class="nav next" id="next" type="button" aria-label="Next picture"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
-  </figure>
-  <div class="thumbs" id="thumbs"></div>
-</section>
-
-<section class="pillars">
-  <article class="pillar">
-    <div class="pillar-pic"><img loading="lazy" src="page/img/skills.jpg" alt="A survivor's page: level, past, and a tree of moves to learn."></div>
-    <div class="pillar-text">
-      <p class="num">Your story</p>
-      <h2>Who were you, before?</h2>
-      <p>Choose a face, a name and a past. Each past is a story of its own, and people out here will read it on you.</p>
-      <p>Then the road: five acts, a journal full of quests, companions who remember what you did, and choices you can't take back. There is more than one way for it to end.</p>
-    </div>
-  </article>
-
-  <article class="pillar flip">
-    <div class="pillar-pic"><img loading="lazy" src="page/img/voicemail.jpg" alt="A phone at 4% battery showing a voicemail from Nell, last October, played 212 times."></div>
-    <div class="pillar-text">
-      <p class="num">Why you came</p>
-      <h2>One voicemail. 212 plays.</h2>
-      <p>You drove a long way on the strength of one message. The road ends at a farm.</p>
-      <p>The farm is only where it starts.</p>
-    </div>
-  </article>
-</section>
-
-<section class="band">
-  <img loading="lazy" class="band-art" src="page/img/mountains.jpg" alt="Snowy mountains with a fallen pylon and a cliff edge.">
-  <div class="band-shade" aria-hidden="true"></div>
-  <div class="band-text">
-    <p class="num">The land</p>
-    <h2>No two valleys are the same</h2>
-    <p>Every new game grows its own sixteen kilometres from a seed: its own roads, rivers, towns and hiding places. Twenty lands to cross. Nobody has walked yours before you.</p>
-  </div>
-</section>
-
-<section class="tiles lands" aria-label="Some of the twenty lands">
-  <figure><img loading="lazy" src="page/img/land-orchards.jpg" alt="The old orchards, in blossom"></figure>
-  <figure><img loading="lazy" src="page/img/land-flooded.jpg" alt="The flooded town"></figure>
-  <figure><img loading="lazy" src="page/img/land-desert.jpg" alt="The desert"></figure>
-  <figure><img loading="lazy" src="page/img/land-frozen.jpg" alt="The frozen lake"></figure>
-  <figure><img loading="lazy" src="page/img/land-city.jpg" alt="The city ruins"></figure>
-  <figure><img loading="lazy" src="page/img/land-burnt.jpg" alt="The burnt forest"></figure>
-  <figure><img loading="lazy" src="page/img/land-canyon.jpg" alt="The canyon"></figure>
-  <figure><img loading="lazy" src="page/img/land-scrap.jpg" alt="The scrapyards"></figure>
-  <p class="fine center tiles-note">Eight of twenty. The rest you find on foot.</p>
-</section>
-
-<section class="who">
-  <p class="num">The living</p>
-  <h2>You are not the only one left</h2>
-  <p class="sub">Forty groups made it this far, each in its own way. Ten of them might take you in. Every one of them wants something.</p>
-  <div class="tiles groups">
-    <figure><img loading="lazy" src="page/img/who-mail.jpg" alt="A basket crossing dark water on a cable"><figcaption><b>The Night Mail</b><i>“Not opened. Not late. Not mine.”</i></figcaption></figure>
-    <figure><img loading="lazy" src="page/img/who-quiet.jpg" alt="People eating together in silence on a wooden deck"><figcaption><b>The Quiet</b><i>They have a word for people like you: the Loud.</i></figcaption></figure>
-    <figure><img loading="lazy" src="page/img/who-wardens.jpg" alt="A lodge in the snow behind sharp rocks"><figcaption><b>The Wardens</b><i>“Wipe your boots.”</i></figcaption></figure>
-    <figure><img loading="lazy" src="page/img/who-zoo.jpg" alt="A crowd at the ticket hut of a zoo"><figcaption><b>Carver Zoo</b><i>“Please do not feed anything.”</i></figcaption></figure>
-    <figure><img loading="lazy" src="page/img/who-train.jpg" alt="A rusted train under steam in a rail yard"><figcaption><b>The Six-Fifteen</b><i>It has not been late since.</i></figcaption></figure>
-    <figure><img loading="lazy" src="page/img/who-halt.jpg" alt="A line of wire across the desert"><figcaption><b>The Long Halt</b><i>“Forty posts, and then the wire.”</i></figcaption></figure>
-    <figure><img loading="lazy" src="page/img/who-tamarack.jpg" alt="A cabin at the edge of a birch wood"><figcaption><b>Camp Tamarack</b><i>“At sixteen, you leave.”</i></figcaption></figure>
-    <figure><img loading="lazy" src="page/img/who-ship.jpg" alt="The hull of a grounded cargo ship"><figcaption><b>The Ship's Company</b><i>She'll float off on a good tide, they say.</i></figcaption></figure>
-    <figure><img loading="lazy" src="page/img/who-works.jpg" alt="Stacks of crushed cars in a scrapyard"><figcaption><b>The Works</b><i>“No gate. Think about why.”</i></figcaption></figure>
-    <figure><img loading="lazy" src="page/img/who-fairview.jpg" alt="A tidy suburban street in the mist"><figcaption><b>Fairview</b><i>“A lovely place to stay.”</i></figcaption></figure>
-  </div>
-</section>
-
-<section class="pillars">
-  <article class="pillar">
-    <div class="pillar-pic"><img loading="lazy" src="page/img/build.jpg" alt="A base seen from above in building view, with the reach of a gun turret drawn on the ground."></div>
-    <div class="pillar-text">
-      <p class="num">Your base</p>
-      <h2>Every wall is yours</h2>
-      <p>Rooms, stairs, towers, gates. Each piece goes exactly where you put it, five floors up if you dare. Wire the power, load the turrets, lay the traps.</p>
-      <p>Then walk the perimeter one last time and ask yourself where it breaks.</p>
-    </div>
-  </article>
-
-  <article class="pillar flip">
-    <div class="pillar-pic"><img loading="lazy" src="page/img/fire.jpg" alt="A concrete fortress at night. Fire, laser beams and a crowd of the dead at the wall."></div>
-    <div class="pillar-text">
-      <p class="num">The dead</p>
-      <h2>They don't trickle in</h2>
-      <p>A few shapes on the road at dusk. Then a hundred. Then more than a thousand at once, and something in the crowd that isn't like the others.</p>
-      <p>Your guns will run dry. Your walls will not all hold. Have a plan for that.</p>
-    </div>
-  </article>
-</section>
-
-<section class="arcade">
-  <div class="arcade-text">
-    <p class="num">Arcade, with friends</p>
-    <h2>Twenty-eight nights. One light.</h2>
-    <p>One hill, one generator, and every night more of them than the last. Four weeks, and something worse waiting at the end of each. Build around it, spend your scrap, and keep the light on until dawn.</p>
-    <p>A week takes about forty-five minutes, and the game saves every morning you live to see. Outlast the last night and it simply doesn't stop. Bring up to five friends, or let computer teammates take the empty seats.</p>
-  </div>
-  <div class="arcade-pic"><img loading="lazy" src="page/img/arcade.jpg" alt="Arcade mode on day one: a generator with a light mast on a hill, and the words Keep the light on until dawn."></div>
-</section>
-
-<section class="state">
-  <h2>What you get</h2>
-  <div class="cols">
-    <div>
-      <ul>
-        <li><b>A full RPG campaign.</b> Five acts, a quest journal, several endings.</li>
-        <li><b>Online co-op for up to six,</b> in the story and in Arcade.</li>
-        <li><b>A 16 km open world,</b> grown from a seed. Twenty lands, never the same twice.</li>
-        <li><b>Forty groups of survivors.</b> Ten to join, the rest to deal with.</li>
-      </ul>
-    </div>
-    <div>
-      <ul>
-        <li><b>Free-form building.</b> Rooms, towers, traps, power, turrets.</li>
-        <li><b>Hordes of over a thousand,</b> and bosses that end bases.</li>
-        <li><b>Your own survivor.</b> A face, a past, a skill tree, companions.</li>
-        <li><b>Hardcore mode,</b> when you think you're ready.</li>
-      </ul>
-    </div>
-  </div>
-  <p class="fine center" style="margin-top:1.2rem">Playing with friends needs the downloaded game. The game updates itself each time it opens.</p>
-</section>
-
-<section class="download" id="download">
-  <h2>Play it tonight</h2>
-  <p class="sub">Free. No account, no launcher. Keyboard and mouse.</p>
-
-  <div class="dl-cards">
-    <div class="dl-card" id="card-mac">
-      <a class="btn" data-os="mac" href="https://github.com/amdlt/dead-acres/raw/apps/Dead-Acres-Mac.zip">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 20h16"/></svg>
-        <span>Download for Mac</span>
-      </a>
-      <p class="fine">Apple and Intel chips</p>
-      <ol>
-        <li>Open the zip, then drag <b>Dead Acres</b> into Applications.</li>
-        <li>Open it. The Mac refuses the first time, because the game is not from the App Store.</li>
-        <li>Go to System Settings, then Privacy &amp; Security, scroll down and click <b>Open Anyway</b>.</li>
-      </ol>
-    </div>
-    <div class="dl-card" id="card-win">
-      <a class="btn" data-os="win" href="https://github.com/amdlt/dead-acres/raw/apps/Dead-Acres-Windows.zip">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 20h16"/></svg>
-        <span>Download for Windows</span>
-      </a>
-      <p class="fine">Windows 10 or 11</p>
-      <ol>
-        <li>Right-click the zip and choose <b>Extract All</b>. Keep the files together in one folder.</li>
-        <li>Open <b>Dead Acres</b>.</li>
-        <li>If Windows shows a blue warning, click <b>More info</b>, then <b>Run anyway</b>.</li>
-      </ol>
-    </div>
-    <div class="dl-card" id="card-linux">
-      <a class="btn" data-os="linux" href="https://github.com/amdlt/dead-acres/raw/apps/Dead-Acres-Linux.tar.gz">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 20h16"/></svg>
-        <span>Download for Linux</span>
-      </a>
-      <p class="fine">64-bit Intel or AMD, a Linux from 2022 or later</p>
-      <ol>
-        <li>Extract the archive. Keep the files together in one folder.</li>
-        <li>Open <b>dead-acres</b> in that folder.</li>
-        <li>On a Steam Deck, add it in Desktop Mode as a non-Steam game.</li>
-      </ol>
-    </div>
-  </div>
-  <p class="fine center">The Mac and Windows warnings appear because the game isn't signed with Apple or Microsoft yet. If it doesn't open, tell whoever sent you this page.</p>
-</section>
-
-</main>
-
-<footer>
-  <p class="foot-title">Dead Acres</p>
-  <p class="studio">A game by <a href="https://rising-tower-studios.github.io/">Rising Tower Studios</a></p>
-  <p>Made with Godot Engine. Licences of the free software inside come in the Licenses folder of each download. The page's typeface is Barlow, under the <a href="page/LICENSE-Barlow.txt">SIL Open Font License</a>.</p>
-</footer>
-
-<div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
-
-<script src="page/page.js"></script>
+<p>Dead Acres has moved.<br><a href="https://rising-tower-studios.github.io/dead-acres/">Go to the new page</a></p>
 </body>
 </html>
