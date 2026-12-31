@@ -295,3 +295,7 @@ footer a { color: var(--mist); }
 @media (max-width: 800px) { .groups.six { grid-template-columns: repeat(2, 1fr); } }
 .dl-card .btn { white-space: nowrap; font-size: 1.12rem; padding-left: 1rem; padding-right: 1rem; }
 @media (max-width: 1000px) { .dl-cards { grid-template-columns: 1fr; max-width: 30rem; margin-left: auto; margin-right: auto; } }
+
+.studio-link { position: absolute; top: 1.1rem; left: 1.25rem; z-index: 5; display: flex; align-items: center; gap: .6rem; color: var(--bone); text-decoration: none; font-family: var(--head); font-weight: 600; font-size: 1.02rem; letter-spacing: .04em; opacity: .88; text-shadow: 0 1px 8px rgba(0,0,0,.7); }
+.studio-link:hover, .studio-link:focus-visible { opacity: 1; }
+.studio-link img { height: 34px; width: auto; filter: drop-shadow(0 1px 6px rgba(0,0,0,.6)); }
