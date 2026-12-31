@@ -33,7 +33,7 @@
 
 The game updates itself each time it opens, so you download it once.
 
-**Mac:** the button is for Macs with an Apple chip. For an older Mac with an Intel chip, take [this download](https://github.com/Rising-Tower-Studios/dead-acres-downloads/raw/apps/Dead-Acres-Mac-Intel.zip) instead (Apple menu, About This Mac tells you which you have). Then open the zip, drag Dead Acres into Applications and open it. The Mac refuses the first time. Go to System Settings > Privacy & Security, scroll down and click Open Anyway.
+**Mac:** open the zip, drag Dead Acres into Applications and open it. The Mac refuses the first time. Go to System Settings > Privacy & Security, scroll down and click Open Anyway.
 
 **Windows:** extract everything into one folder, keep the files together and open Dead Acres. If Windows shows a warning, click More info, then Run anyway.
 
